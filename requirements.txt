@@ -1,0 +1,62 @@
+# Core LLM + LangChain ecosystem
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+langchain-experimental>=0.0.60
+
+# LangGraph (for multi-agent / ReAct-style workflows)
+langgraph>=0.0.40
+
+# LCEL / Runnable pipelines support
+langchain-openai>=0.1.0
+
+# Groq integration
+groq>=0.5.0
+
+# Environment variables
+python-dotenv>=1.0.1
+
+# HTTP requests
+requests>=2.31.0
+httpx>=0.27.0
+
+# Tavily search tool
+tavily-python>=0.3.3
+
+# Web scraping
+beautifulsoup4>=4.12.3
+lxml>=5.2.1
+
+# Async support
+aiohttp>=3.9.5
+async-timeout>=4.0.3
+
+# Data handling
+pydantic>=2.7.1
+pandas>=2.2.2
+
+# JSON & parsing utilities
+orjson>=3.10.3
+
+# Logging / debugging
+loguru>=0.7.2
+
+# CLI / Dev tools
+tqdm>=4.66.4
+
+# Optional but useful for token counting & text splitting
+tiktoken>=0.7.0
+
+# Retry / robustness
+tenacity>=8.2.3
+
+# FastAPI (if you later expose as API)
+fastapi>=0.111.0
+uvicorn>=0.30.0
+
+# Optional: Jupyter for experimentation
+notebook>=7.2.0
+ipykernel>=6.29.4
+
+langchain-groq>=0.1.0
+langgraph>=0.0.40

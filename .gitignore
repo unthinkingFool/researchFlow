@@ -1,0 +1,14 @@
+# Secrets and Environment Variables
+.env
+
+# Python Virtual Environments
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
